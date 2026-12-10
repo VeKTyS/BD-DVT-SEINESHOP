@@ -1,0 +1,2146 @@
+[
+  {
+    "code_magasin": "M001",
+    "nom": "Seine & Shop Paris 1er",
+    "adresse": {
+      "rue": "61 avenue Jean Jaurès",
+      "code_postal": "75001",
+      "ville": "PARIS"
+    },
+    "code_commune": "75101",
+    "coordonnees": {
+      "lat": xxxxxx,
+      "lon": xxxxxxx
+    },
+    "surface_m2": 1100,
+    "format": "standard",
+    "date_ouverture": "14/05/2009",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M002",
+    "nom": "Seine & Shop Paris 18e",
+    "adresse": {
+      "rue": "114 rue Victor Hugo",
+      "code_postal": "75018",
+      "ville": "Paris"
+    },
+    "code_commune": "75118",
+    "coordonnees": {
+      "lat": null,
+      "lon": null
+    },
+    "surface_m2": 1780,
+    "format": "standard",
+    "date_ouverture": "2001-07-15",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M003",
+    "nom": "Seine & Shop Paris 16e",
+    "adresse": {
+      "rue": "140 allée des Tilleuls",
+      "code_postal": "75016",
+      "ville": "Paris"
+    },
+    "code_commune": "75116",
+    "surface_m2": 1580,
+    "format": "standard",
+    "date_ouverture": "1998-08-28",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M004",
+    "nom": "Seine & Shop Paris 2e",
+    "adresse": {
+      "rue": "160 chemin des Vignes",
+      "code_postal": "75002",
+      "ville": "PARIS"
+    },
+    "code_commune": "75102",
+    "coordonnees": {
+      "lat": 48.848555,
+      "lon": 2.330042
+    },
+    "surface_m2": 1050,
+    "format": "standard",
+    "date_ouverture": "2006-07-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M005",
+    "nom": "Seine & Shop Paris 9e",
+    "adresse": {
+      "rue": "170 rue du Château",
+      "code_postal": "75009",
+      "ville": "Paris"
+    },
+    "code_commune": "75109",
+    "coordonnees": null,
+    "surface_m2": 840,
+    "format": "standard",
+    "date_ouverture": "2001-07-06",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M006",
+    "nom": "Seine & Shop Marseille 1er",
+    "adresse": {
+      "rue": "56 rue des Écoles",
+      "code_postal": "13001",
+      "ville": "Marseille"
+    },
+    "code_commune": "13201",
+    "coordonnees": {
+      "lat": 43.303838,
+      "lon": 5.381725
+    },
+    "surface_m2": 1130,
+    "format": "standard",
+    "date_ouverture": "2021-04-02",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M007",
+    "nom": "Seine & Shop Marseille 2e",
+    "adresse": {
+      "rue": "1 avenue Foch",
+      "code_postal": "13002",
+      "ville": "MARSEILLE"
+    },
+    "code_commune": "13202",
+    "coordonnees": {
+      "lat": 43.315638,
+      "lon": 5.400653
+    },
+    "surface_m2": 1260,
+    "format": "standard",
+    "date_ouverture": "2024-10-05",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M008",
+    "nom": "Seine & Shop Marseille 6e",
+    "adresse": {
+      "rue": "175 rue Carnot",
+      "code_postal": "13006",
+      "ville": "Marseille"
+    },
+    "code_commune": "13206",
+    "coordonnees": {
+      "lat": 43.296591,
+      "lon": 5.380894
+    },
+    "surface_m2": 400,
+    "format": "city",
+    "date_ouverture": "2015-09-06",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M009",
+    "nom": "Seine & Shop Lyon 88e",
+    "adresse": {
+      "rue": "174 rue du Moulin",
+      "code_postal": "69008",
+      "ville": "Lyon"
+    },
+    "code_commune": "69388",
+    "coordonnees": {
+      "lat": 45.74324,
+      "lon": 4.845044
+    },
+    "surface_m2": 1260,
+    "format": "standard",
+    "date_ouverture": "2024-04-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M010",
+    "nom": "Seine & Shop Lyon 82e",
+    "adresse": {
+      "rue": "118 rue du Moulin",
+      "code_postal": "69002",
+      "ville": "Lyon"
+    },
+    "code_commune": "69382",
+    "coordonnees": null,
+    "surface_m2": 660,
+    "format": "city",
+    "date_ouverture": "2014-01-10",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M011",
+    "nom": "Seine & Shop Lyon 86e",
+    "adresse": {
+      "rue": "46 rue Jules Ferry",
+      "code_postal": "69006",
+      "ville": "LYON"
+    },
+    "code_commune": "69386",
+    "coordonnees": {
+      "lat": null,
+      "lon": null
+    },
+    "surface_m2": 1510,
+    "format": "standard",
+    "date_ouverture": "02/12/1999",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M012",
+    "nom": "Seine & Shop Toulouse",
+    "adresse": {
+      "rue": "93 chemin des Vignes",
+      "code_postal": "31000",
+      "ville": "Toulouse"
+    },
+    "code_commune": "31555",
+    "coordonnees": {
+      "lat": 43.588646,
+      "lon": null
+    },
+    "surface_m2": 1380,
+    "format": "standard",
+    "date_ouverture": "2002-08-01",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M013",
+    "nom": "Seine & Shop Nice",
+    "adresse": {
+      "rue": "160 avenue de la Libération",
+      "code_postal": "06000",
+      "ville": "Nice"
+    },
+    "code_commune": "06088",
+    "coordonnees": {
+      "lat": null,
+      "lon": 7.283453
+    },
+    "surface_m2": 1680,
+    "format": "standard",
+    "date_ouverture": "2010-11-22",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M014",
+    "nom": "Seine & Shop Nantes",
+    "adresse": {
+      "rue": "112 rue Victor Hugo",
+      "code_postal": "44000",
+      "ville": "Nantes"
+    },
+    "code_commune": "44109",
+    "coordonnees": {
+      "lat": 47.213599,
+      "lon": -1.569022
+    },
+    "surface_m2": 2250,
+    "format": "standard",
+    "date_ouverture": "2017-05-11",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M015",
+    "nom": "Seine & Shop Montpellier",
+    "adresse": {
+      "rue": "32 rue du Château",
+      "code_postal": "34000",
+      "ville": "MONTPELLIER"
+    },
+    "code_commune": "34172",
+    "coordonnees": {
+      "lat": 43.623768,
+      "lon": 3.890369
+    },
+    "surface_m2": 1980,
+    "format": "standard",
+    "date_ouverture": "2000-12-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M016",
+    "nom": "Seine & Shop Strasbourg",
+    "adresse": {
+      "rue": "103 chemin des Vignes",
+      "code_postal": "67000",
+      "ville": "Strasbourg"
+    },
+    "code_commune": "67482",
+    "coordonnees": {
+      "lat": 48.574859,
+      "lon": 7.742213
+    },
+    "surface_m2": 1710,
+    "format": "standard",
+    "date_ouverture": "17/03/2004",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M017",
+    "nom": "Seine & Shop Bordeaux",
+    "adresse": {
+      "rue": "140 rue Carnot",
+      "code_postal": "33000",
+      "ville": "Bordeaux"
+    },
+    "code_commune": "33063",
+    "coordonnees": {
+      "lat": 44.832182,
+      "lon": -0.581665
+    },
+    "surface_m2": 1940,
+    "format": "standard",
+    "date_ouverture": "2007-11-16",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M018",
+    "nom": "Seine & Shop Lille",
+    "adresse": {
+      "rue": "58 rue Victor Hugo",
+      "code_postal": "59000",
+      "ville": "Lille"
+    },
+    "code_commune": "59350",
+    "coordonnees": {
+      "lat": 50.634988,
+      "lon": 3.051606
+    },
+    "surface_m2": 1440,
+    "format": "standard",
+    "date_ouverture": "2003-10-28",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M019",
+    "nom": "Seine & Shop Rennes",
+    "adresse": {
+      "rue": "8 rue des Écoles",
+      "code_postal": "35000",
+      "ville": "Rennes"
+    },
+    "code_commune": "35238",
+    "coordonnees": {
+      "lat": 48.092901,
+      "lon": -1.680119
+    },
+    "surface_m2": 1790,
+    "format": "standard",
+    "date_ouverture": "2007-06-15",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M020",
+    "nom": "Seine & Shop Toulon",
+    "adresse": {
+      "rue": "140 rue Pasteur",
+      "code_postal": "83000",
+      "ville": "Toulon"
+    },
+    "code_commune": "83137",
+    "coordonnees": {
+      "lat": 43.131455,
+      "lon": 5.926271
+    },
+    "surface_m2": 1160,
+    "format": "standard",
+    "date_ouverture": "22/03/2020",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M021",
+    "nom": "Seine & Shop Reims",
+    "adresse": {
+      "rue": "106 avenue du Général de Gaulle",
+      "code_postal": "51100",
+      "ville": "Reims"
+    },
+    "code_commune": "51454",
+    "coordonnees": {
+      "lat": 49.261986,
+      "lon": 4.019222
+    },
+    "surface_m2": 1030,
+    "format": "standard",
+    "date_ouverture": "2018-09-28",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M022",
+    "nom": "Seine & Shop Saint-Étienne",
+    "adresse": {
+      "rue": "12 rue de Paris",
+      "code_postal": "42000",
+      "ville": "Saint-Étienne"
+    },
+    "code_commune": "42218",
+    "coordonnees": {
+      "lat": 45.427789,
+      "lon": 4.404089
+    },
+    "surface_m2": 1290,
+    "format": "standard",
+    "date_ouverture": "1998-09-23",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M023",
+    "nom": "Seine & Shop Le Havre",
+    "adresse": {
+      "rue": "81 avenue du Général de Gaulle",
+      "code_postal": "76600",
+      "ville": "Le Havre"
+    },
+    "code_commune": "76351",
+    "coordonnees": {
+      "lat": 49.482062,
+      "lon": 0.115058
+    },
+    "surface_m2": 1420,
+    "format": "standard",
+    "date_ouverture": "2001-02-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M024",
+    "nom": "Seine & Shop Villeurbanne",
+    "adresse": {
+      "rue": "88 rue de Paris",
+      "code_postal": "69100",
+      "ville": "Villeurbanne"
+    },
+    "code_commune": "69266",
+    "coordonnees": {
+      "lat": 45.766481,
+      "lon": 4.881948
+    },
+    "surface_m2": 1560,
+    "format": "standard",
+    "date_ouverture": "2018-08-11",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M025",
+    "nom": "Seine & Shop Dijon",
+    "adresse": {
+      "rue": "8 avenue Foch",
+      "code_postal": "21000",
+      "ville": "Dijon"
+    },
+    "code_commune": "21231",
+    "coordonnees": {
+      "lat": 47.306116,
+      "lon": 5.010392
+    },
+    "surface_m2": 1350,
+    "format": "standard",
+    "date_ouverture": "2016-12-24",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M026",
+    "nom": "Seine & Shop Angers",
+    "adresse": {
+      "rue": "12 chemin des Vignes",
+      "code_postal": "49000",
+      "ville": "Angers"
+    },
+    "code_commune": "49007",
+    "coordonnees": {
+      "lat": 47.471503,
+      "lon": -0.557227
+    },
+    "surface_m2": 1720,
+    "format": "standard",
+    "date_ouverture": "2018-07-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M027",
+    "nom": "Seine & Shop Grenoble",
+    "adresse": {
+      "rue": "152 rue du Moulin",
+      "code_postal": "38000",
+      "ville": "Grenoble"
+    },
+    "code_commune": "38185",
+    "coordonnees": {
+      "lat": 45.182004,
+      "lon": 5.719364
+    },
+    "surface_m2": 1620,
+    "format": "standard",
+    "date_ouverture": "2000-05-13",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M028",
+    "nom": "Seine & Shop Nîmes",
+    "adresse": {
+      "rue": "111 rue Jules Ferry",
+      "code_postal": "30000",
+      "ville": "Nîmes"
+    },
+    "code_commune": "30189",
+    "coordonnees": {
+      "lat": 43.858377,
+      "lon": 4.360662
+    },
+    "surface_m2": 1630,
+    "format": "standard",
+    "date_ouverture": "2016-09-09",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M029",
+    "nom": "Seine & Shop Aix-en-Provence",
+    "adresse": {
+      "rue": "160 rue Victor Hugo",
+      "code_postal": "13080",
+      "ville": "Aix-en-Provence"
+    },
+    "code_commune": "13001",
+    "coordonnees": {
+      "lat": 43.509178,
+      "lon": 5.46136
+    },
+    "surface_m2": 830,
+    "format": "standard",
+    "date_ouverture": "2001-02-09",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M030",
+    "nom": "Seine & Shop Saint-Denis",
+    "adresse": {
+      "rue": "144 rue de la Gare",
+      "code_postal": "93200",
+      "ville": "Saint-Denis"
+    },
+    "code_commune": "93066",
+    "coordonnees": {
+      "lat": 48.933601,
+      "lon": 2.373989
+    },
+    "surface_m2": 2020,
+    "format": "standard",
+    "date_ouverture": "2025-06-06",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M031",
+    "nom": "Seine & Shop Clermont-Ferrand",
+    "adresse": {
+      "rue": "16 rue Victor Hugo",
+      "code_postal": "63000",
+      "ville": "Clermont-Ferrand"
+    },
+    "code_commune": "63113",
+    "coordonnees": {
+      "lat": 45.794399,
+      "lon": 3.081767
+    },
+    "surface_m2": 1100,
+    "format": "standard",
+    "date_ouverture": "09/04/2015",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M032",
+    "nom": "Seine & Shop Le Mans",
+    "adresse": {
+      "rue": "31 rue de la République",
+      "code_postal": "72000",
+      "ville": "Le Mans"
+    },
+    "code_commune": "72181",
+    "coordonnees": {
+      "lat": null,
+      "lon": null
+    },
+    "surface_m2": 1100,
+    "format": "standard",
+    "date_ouverture": "2007-08-15",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M033",
+    "nom": "Seine & Shop Brest",
+    "adresse": {
+      "rue": "174 rue Victor Hugo",
+      "code_postal": "29200",
+      "ville": "Brest"
+    },
+    "code_commune": "29019",
+    "coordonnees": {
+      "lat": null,
+      "lon": null
+    },
+    "surface_m2": 1290,
+    "format": "standard",
+    "date_ouverture": "21/04/2012",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M034",
+    "nom": "Seine & Shop Tours",
+    "adresse": {
+      "rue": "73 rue de la Paix",
+      "code_postal": "37000",
+      "ville": "Tours"
+    },
+    "code_commune": "37261",
+    "coordonnees": {
+      "lat": 47.40597,
+      "lon": 0.712932
+    },
+    "surface_m2": 1330,
+    "format": "standard",
+    "date_ouverture": "14/10/2000",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M035",
+    "nom": "Seine & Shop Amiens",
+    "adresse": {
+      "rue": "114 rue Nationale",
+      "code_postal": "80000",
+      "ville": "Amiens"
+    },
+    "code_commune": "80021",
+    "coordonnees": {
+      "lat": 49.90075,
+      "lon": 2.324834
+    },
+    "surface_m2": 1130,
+    "format": "standard",
+    "date_ouverture": "2008-04-25",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M036",
+    "nom": "Seine & Shop Annecy",
+    "adresse": {
+      "rue": "7 rue Jules Ferry",
+      "code_postal": "74000",
+      "ville": "Annecy"
+    },
+    "code_commune": "74010",
+    "coordonnees": {
+      "lat": 45.90513,
+      "lon": 6.109578
+    },
+    "surface_m2": 1360,
+    "format": "standard",
+    "date_ouverture": "2005-08-17",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M037",
+    "nom": "Seine & Shop Limoges",
+    "adresse": {
+      "rue": "163 place de l'Église",
+      "code_postal": "87000",
+      "ville": "Limoges"
+    },
+    "code_commune": "87085",
+    "coordonnees": null,
+    "surface_m2": 1020,
+    "format": "standard",
+    "date_ouverture": "2006-08-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M038",
+    "nom": "Seine & Shop Metz",
+    "adresse": {
+      "rue": "142 rue des Écoles",
+      "code_postal": "57000",
+      "ville": "Metz"
+    },
+    "code_commune": "57463",
+    "coordonnees": null,
+    "surface_m2": 1120,
+    "format": "standard",
+    "date_ouverture": "2017-06-10",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M039",
+    "nom": "Seine & Shop Perpignan",
+    "adresse": {
+      "rue": "81 avenue de la Libération",
+      "code_postal": "66000",
+      "ville": "Perpignan"
+    },
+    "code_commune": "66136",
+    "coordonnees": {
+      "lat": 42.692215,
+      "lon": 2.890883
+    },
+    "surface_m2": 1820,
+    "format": "standard",
+    "date_ouverture": "2013-09-21",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M040",
+    "nom": "Seine & Shop Boulogne-Billancourt",
+    "adresse": {
+      "rue": "118 avenue du Général de Gaulle",
+      "code_postal": "92100",
+      "ville": "Boulogne-Billancourt"
+    },
+    "code_commune": "92012",
+    "coordonnees": {
+      "lat": 48.827579,
+      "lon": 2.245992
+    },
+    "surface_m2": 1530,
+    "format": "standard",
+    "date_ouverture": "11/02/2014",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M041",
+    "nom": "Seine & Shop Besançon",
+    "adresse": {
+      "rue": "152 boulevard Pasteur",
+      "code_postal": "25000",
+      "ville": "Besançon"
+    },
+    "code_commune": "25056",
+    "coordonnees": {
+      "lat": 47.247806,
+      "lon": 6.0225
+    },
+    "surface_m2": 1070,
+    "format": "standard",
+    "date_ouverture": "1999-03-15",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M042",
+    "nom": "Seine & Shop Rouen",
+    "adresse": {
+      "rue": "143 rue Pasteur",
+      "code_postal": "76000",
+      "ville": "ROUEN"
+    },
+    "code_commune": "76540",
+    "coordonnees": {
+      "lat": null,
+      "lon": null
+    },
+    "surface_m2": 1670,
+    "format": "standard",
+    "date_ouverture": "2004-10-02",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M043",
+    "nom": "Seine & Shop Orléans",
+    "adresse": {
+      "rue": "19 chemin des Vignes",
+      "code_postal": "45000",
+      "ville": "Orleans"
+    },
+    "code_commune": "45234",
+    "coordonnees": {
+      "lat": 47.887893,
+      "lon": 1.888612
+    },
+    "surface_m2": 1660,
+    "format": "standard",
+    "date_ouverture": "2002-06-25",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M044",
+    "nom": "Seine & Shop Montreuil",
+    "adresse": {
+      "rue": "110 rue de la Gare",
+      "code_postal": "93100",
+      "ville": "Montreuil"
+    },
+    "code_commune": "93048",
+    "coordonnees": {
+      "lat": 48.894417,
+      "lon": 2.458002
+    },
+    "surface_m2": 1150,
+    "format": "standard",
+    "date_ouverture": "2019-06-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M045",
+    "nom": "Seine & Shop Caen",
+    "adresse": {
+      "rue": "122 avenue du Général de Gaulle",
+      "code_postal": "14000",
+      "ville": "Caen"
+    },
+    "code_commune": "14118",
+    "coordonnees": {
+      "lat": 49.199252,
+      "lon": -0.365866
+    },
+    "surface_m2": 770,
+    "format": "city",
+    "date_ouverture": "04/02/2019",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M046",
+    "nom": "Seine & Shop Argenteuil",
+    "adresse": {
+      "rue": "32 avenue de la Libération",
+      "code_postal": "95100",
+      "ville": "Argenteuil"
+    },
+    "code_commune": "95018",
+    "coordonnees": {
+      "lat": 48.947975,
+      "lon": 2.239286
+    },
+    "surface_m2": 1460,
+    "format": "standard",
+    "date_ouverture": "2007-12-22",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M047",
+    "nom": "Seine & Shop Mulhouse",
+    "adresse": {
+      "rue": "36 rue de Paris",
+      "code_postal": "68100",
+      "ville": "Mulhouse"
+    },
+    "code_commune": "68224",
+    "coordonnees": {
+      "lat": 47.738929,
+      "lon": 7.322772
+    },
+    "surface_m2": 1370,
+    "format": "standard",
+    "date_ouverture": "2012-09-11",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M048",
+    "nom": "Seine & Shop Nancy",
+    "adresse": {
+      "rue": "132 rue Jules Ferry",
+      "code_postal": "54000",
+      "ville": "Nancy"
+    },
+    "code_commune": "54395",
+    "coordonnees": {
+      "lat": 48.697652,
+      "lon": 6.193367
+    },
+    "surface_m2": 1320,
+    "format": "standard",
+    "date_ouverture": "27/09/2018",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M049",
+    "nom": "Seine & Shop Tourcoing",
+    "adresse": {
+      "rue": "54 rue des Écoles",
+      "code_postal": "59200",
+      "ville": "Tourcoing"
+    },
+    "code_commune": "59599",
+    "coordonnees": {
+      "lat": 50.71421,
+      "lon": 3.158022
+    },
+    "surface_m2": 1050,
+    "format": "standard",
+    "date_ouverture": "2000-04-25",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M050",
+    "nom": "Seine & Shop Roubaix",
+    "adresse": {
+      "rue": "44 rue Pasteur",
+      "code_postal": "59100",
+      "ville": "Roubaix"
+    },
+    "code_commune": "59512",
+    "coordonnees": {
+      "lat": 50.701701,
+      "lon": 3.16885
+    },
+    "surface_m2": 1180,
+    "format": "standard",
+    "date_ouverture": "2000-07-18",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M051",
+    "nom": "Seine & Shop Nanterre",
+    "adresse": {
+      "rue": "142 rue Pasteur",
+      "code_postal": "92000",
+      "ville": "Nanterre"
+    },
+    "code_commune": "92050",
+    "coordonnees": {
+      "lat": 48.892776,
+      "lon": 2.210768
+    },
+    "surface_m2": 1120,
+    "format": "standard",
+    "date_ouverture": "2003-01-30",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M052",
+    "nom": "Seine & Shop Vitry-sur-Seine",
+    "adresse": {
+      "rue": "81 rue de la Paix",
+      "code_postal": "94400",
+      "ville": "Vitry-sur-Seine"
+    },
+    "code_commune": "94081",
+    "coordonnees": {
+      "lat": 48.791069,
+      "lon": 2.405861
+    },
+    "surface_m2": 1660,
+    "format": "standard",
+    "date_ouverture": "2011-12-12",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M053",
+    "nom": "Seine & Shop Asnières-sur-Seine",
+    "adresse": {
+      "rue": "87 rue de la République",
+      "code_postal": "92600",
+      "ville": "Asnières-sur-Seine"
+    },
+    "code_commune": "92004",
+    "coordonnees": {
+      "lat": 48.910133,
+      "lon": 2.27782
+    },
+    "surface_m2": 630,
+    "format": "city",
+    "date_ouverture": "2018-07-09",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M054",
+    "nom": "Seine & Shop Créteil",
+    "adresse": {
+      "rue": "172 rue de la Paix",
+      "code_postal": "94000",
+      "ville": "Créteil"
+    },
+    "code_commune": "94028",
+    "coordonnees": {
+      "lat": 48.781324,
+      "lon": 2.450077
+    },
+    "surface_m2": 1440,
+    "format": "standard",
+    "date_ouverture": "25/08/2010",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M055",
+    "nom": "Seine & Shop Avignon",
+    "adresse": {
+      "rue": "122 impasse des Lilas",
+      "code_postal": "84000",
+      "ville": "Avignon"
+    },
+    "code_commune": "84007",
+    "coordonnees": {
+      "lat": 43.947193,
+      "lon": 4.817083
+    },
+    "surface_m2": 1340,
+    "format": "standard",
+    "date_ouverture": "2010-02-06",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M056",
+    "nom": "Seine & Shop Colombes",
+    "adresse": {
+      "rue": "60 rue des Fleurs",
+      "code_postal": "92700",
+      "ville": "Colombes"
+    },
+    "code_commune": "92025",
+    "coordonnees": {
+      "lat": 48.905017,
+      "lon": 2.25677
+    },
+    "surface_m2": 540,
+    "format": "city",
+    "date_ouverture": "2006-04-04",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M057",
+    "nom": "Seine & Shop Poitiers",
+    "adresse": {
+      "rue": "22 boulevard Gambetta",
+      "code_postal": "86000",
+      "ville": "Poitiers"
+    },
+    "code_commune": "86194",
+    "coordonnees": {
+      "lat": 46.590456,
+      "lon": 0.325113
+    },
+    "surface_m2": 1320,
+    "format": "standard",
+    "date_ouverture": "2005-12-24",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M058",
+    "nom": "Seine & Shop Aubervilliers",
+    "adresse": {
+      "rue": "72 rue Jules Ferry",
+      "code_postal": "93300",
+      "ville": "Aubervilliers"
+    },
+    "code_commune": "93001",
+    "coordonnees": {
+      "lat": 48.913964,
+      "lon": 2.399792
+    },
+    "surface_m2": 1070,
+    "format": "standard",
+    "date_ouverture": "2015-09-13",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M059",
+    "nom": "Seine & Shop Aulnay-sous-Bois",
+    "adresse": {
+      "rue": "170 rue de Paris",
+      "code_postal": "93600",
+      "ville": "AULNAY-SOUS-BOIS"
+    },
+    "code_commune": "93005",
+    "coordonnees": {
+      "lat": 48.943659,
+      "lon": 2.475315
+    },
+    "surface_m2": 1200,
+    "format": "standard",
+    "date_ouverture": "2020-11-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M060",
+    "nom": "Seine & Shop Dunkerque",
+    "adresse": {
+      "rue": "12 rue Nationale",
+      "code_postal": "59140",
+      "ville": "Dunkerque"
+    },
+    "code_commune": "59183",
+    "coordonnees": {
+      "lat": 51.040983,
+      "lon": 2.369333
+    },
+    "surface_m2": 1150,
+    "format": "standard",
+    "date_ouverture": "2012-02-20",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M061",
+    "nom": "Seine & Shop Versailles",
+    "adresse": {
+      "rue": "67 rue de Paris",
+      "code_postal": "78000",
+      "ville": "Versailles"
+    },
+    "code_commune": "78646",
+    "coordonnees": {
+      "lat": 48.810503,
+      "lon": 2.127339
+    },
+    "surface_m2": 1360,
+    "format": "standard",
+    "date_ouverture": "2018-04-20",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M062",
+    "nom": "Seine & Shop Courbevoie",
+    "adresse": {
+      "rue": "102 rue Nationale",
+      "code_postal": "92400",
+      "ville": "Courbevoie"
+    },
+    "code_commune": "92026",
+    "coordonnees": {
+      "lat": 48.89619,
+      "lon": 2.251285
+    },
+    "surface_m2": 1030,
+    "format": "standard",
+    "date_ouverture": "2002-09-18",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M063",
+    "nom": "Seine & Shop Rueil-Malmaison",
+    "adresse": {
+      "rue": "105 rue des Fleurs",
+      "code_postal": "92500",
+      "ville": "Rueil-Malmaison"
+    },
+    "code_commune": "92063",
+    "coordonnees": {
+      "lat": 48.876532,
+      "lon": 2.183997
+    },
+    "surface_m2": 1180,
+    "format": "standard",
+    "date_ouverture": "06/02/1999",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M064",
+    "nom": "Seine & Shop Béziers",
+    "adresse": {
+      "rue": "90 rue Émile Zola",
+      "code_postal": "34500",
+      "ville": "Béziers"
+    },
+    "code_commune": "34032",
+    "coordonnees": {
+      "lat": 43.338985,
+      "lon": 3.202264
+    },
+    "surface_m2": 1680,
+    "format": "standard",
+    "date_ouverture": "2018-07-22",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M065",
+    "nom": "Seine & Shop Pau",
+    "adresse": {
+      "rue": "122 rue du Château",
+      "code_postal": "64000",
+      "ville": "PAU"
+    },
+    "code_commune": "64445",
+    "coordonnees": {
+      "lat": 43.316077,
+      "lon": -0.354077
+    },
+    "surface_m2": 1430,
+    "format": "standard",
+    "date_ouverture": "2015-03-02",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M066",
+    "nom": "Seine & Shop La Rochelle",
+    "adresse": {
+      "rue": "133 boulevard Pasteur",
+      "code_postal": "17000",
+      "ville": "La Rochelle"
+    },
+    "code_commune": "17300",
+    "coordonnees": {
+      "lat": 46.146915,
+      "lon": -1.142291
+    },
+    "surface_m2": 1460,
+    "format": "standard",
+    "date_ouverture": "2019-01-23",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M067",
+    "nom": "Seine & Shop Cherbourg-en-Cotentin",
+    "adresse": {
+      "rue": "117 rue de Paris",
+      "code_postal": "50100",
+      "ville": "Cherbourg-en-Cotentin"
+    },
+    "code_commune": "50129",
+    "coordonnees": {
+      "lat": 49.638077,
+      "lon": -1.614742
+    },
+    "surface_m2": 950,
+    "format": "standard",
+    "date_ouverture": "28/12/2005",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M068",
+    "nom": "Seine & Shop Mérignac",
+    "adresse": {
+      "rue": "23 rue du Moulin",
+      "code_postal": "33700",
+      "ville": "MÉRIGNAC"
+    },
+    "code_commune": "33281",
+    "coordonnees": {
+      "lat": 44.850116,
+      "lon": -0.641838
+    },
+    "surface_m2": 1600,
+    "format": "standard",
+    "date_ouverture": "1999-10-27",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M069",
+    "nom": "Seine & Shop Champigny-sur-Marne",
+    "adresse": {
+      "rue": "82 rue Carnot",
+      "code_postal": "94500",
+      "ville": "Champigny-sur-Marne"
+    },
+    "code_commune": "94017",
+    "coordonnees": {
+      "lat": 48.828072,
+      "lon": 2.490727
+    },
+    "surface_m2": 1370,
+    "format": "standard",
+    "date_ouverture": "29/08/2020",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M070",
+    "nom": "Seine & Shop Antibes",
+    "adresse": {
+      "rue": "170 avenue du Général de Gaulle",
+      "code_postal": 6160,
+      "ville": "Antibes"
+    },
+    "code_commune": "06004",
+    "coordonnees": {
+      "lat": 43.591614,
+      "lon": 7.126099
+    },
+    "surface_m2": 980,
+    "format": "standard",
+    "date_ouverture": "13/01/2018",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M071",
+    "nom": "Seine & Shop Saint-Maur-des-Fossés",
+    "adresse": {
+      "rue": "48 place de l'Église",
+      "code_postal": "94100",
+      "ville": "Saint-Maur-des-Fossés"
+    },
+    "code_commune": "94068",
+    "coordonnees": {
+      "lat": 48.799026,
+      "lon": 2.497266
+    },
+    "surface_m2": 910,
+    "format": "standard",
+    "date_ouverture": "2002-09-23",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M072",
+    "nom": "Seine & Shop Ajaccio",
+    "adresse": {
+      "rue": "157 rue Émile Zola",
+      "code_postal": "20000",
+      "ville": "AJACCIO"
+    },
+    "code_commune": "2A004",
+    "coordonnees": {
+      "lat": 41.931267,
+      "lon": 8.745334
+    },
+    "surface_m2": 1190,
+    "format": "standard",
+    "date_ouverture": "2007-08-10",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M073",
+    "nom": "Seine & Shop Saint-Nazaire",
+    "adresse": {
+      "rue": "94 allée des Tilleuls",
+      "code_postal": "44600",
+      "ville": "Saint-Nazaire"
+    },
+    "code_commune": "44184",
+    "coordonnees": {
+      "lat": 47.270631,
+      "lon": -2.224313
+    },
+    "surface_m2": 1040,
+    "format": "standard",
+    "date_ouverture": "2019-06-27",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M074",
+    "nom": "Seine & Shop Cannes",
+    "adresse": {
+      "rue": "140 avenue Jean Jaurès",
+      "code_postal": "06150",
+      "ville": "Cannes"
+    },
+    "code_commune": "06029",
+    "coordonnees": {
+      "lat": 43.550852,
+      "lon": 7.005149
+    },
+    "surface_m2": 1590,
+    "format": "standard",
+    "date_ouverture": "2017-11-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M075",
+    "nom": "Seine & Shop Noisy-le-Grand",
+    "adresse": {
+      "rue": "111 rue Pasteur",
+      "code_postal": "93160",
+      "ville": "Noisy-le-Grand"
+    },
+    "code_commune": "93051",
+    "coordonnees": {
+      "lat": 48.839268,
+      "lon": 2.541379
+    },
+    "surface_m2": 880,
+    "format": "standard",
+    "date_ouverture": "2015-12-06",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M076",
+    "nom": "Seine & Shop Drancy",
+    "adresse": {
+      "rue": "77 boulevard Gambetta",
+      "code_postal": "93700",
+      "ville": "DRANCY"
+    },
+    "code_commune": "93029",
+    "coordonnees": {
+      "lat": 48.910287,
+      "lon": 2.465184
+    },
+    "surface_m2": 810,
+    "format": "standard",
+    "date_ouverture": "17/08/2009",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M077",
+    "nom": "Seine & Shop Cergy",
+    "adresse": {
+      "rue": "149 rue Carnot",
+      "code_postal": "95000",
+      "ville": "Cergy"
+    },
+    "code_commune": "95127",
+    "coordonnees": {
+      "lat": 49.029885,
+      "lon": 2.095165
+    },
+    "surface_m2": 1010,
+    "format": "standard",
+    "date_ouverture": "2000-04-08",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M078",
+    "nom": "Seine & Shop Levallois-Perret",
+    "adresse": {
+      "rue": "42 rue Nationale",
+      "code_postal": "92300",
+      "ville": "Levallois-Perret"
+    },
+    "code_commune": "92044",
+    "coordonnees": {
+      "lat": 48.897922,
+      "lon": 2.288142
+    },
+    "surface_m2": 940,
+    "format": "standard",
+    "date_ouverture": "2000-02-27",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M079",
+    "nom": "Seine & Shop Issy-les-Moulineaux",
+    "adresse": {
+      "rue": "25 boulevard Pasteur",
+      "code_postal": "92130",
+      "ville": "Issy-les-Moulineaux"
+    },
+    "code_commune": "92040",
+    "coordonnees": {
+      "lat": 48.806034,
+      "lon": 2.277227
+    },
+    "surface_m2": 1100,
+    "format": "standard",
+    "date_ouverture": "2024-04-24",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M080",
+    "nom": "Seine & Shop Calais",
+    "adresse": {
+      "rue": "147 rue Pasteur",
+      "code_postal": "62100",
+      "ville": "CALAIS"
+    },
+    "code_commune": "62193",
+    "coordonnees": {
+      "lat": 50.970862,
+      "lon": 1.871926
+    },
+    "surface_m2": 1300,
+    "format": "standard",
+    "date_ouverture": "18/03/2015",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M081",
+    "nom": "Seine & Shop Pessac",
+    "adresse": {
+      "rue": "135 rue Victor Hugo",
+      "code_postal": "33600",
+      "ville": "Pessac"
+    },
+    "code_commune": "33318",
+    "coordonnees": {
+      "lat": 44.808392,
+      "lon": -0.643887
+    },
+    "surface_m2": 720,
+    "format": "city",
+    "date_ouverture": "2013-07-04",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M082",
+    "nom": "Seine & Shop Colmar",
+    "adresse": {
+      "rue": "153 rue Émile Zola",
+      "code_postal": "68000",
+      "ville": "Colmar"
+    },
+    "code_commune": "68066",
+    "coordonnees": {
+      "lat": 48.071208,
+      "lon": 7.347314
+    },
+    "surface_m2": 1080,
+    "format": "standard",
+    "date_ouverture": "2018-11-20",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M083",
+    "nom": "Seine & Shop Vénissieux",
+    "adresse": {
+      "rue": "75 rue Carnot",
+      "code_postal": "69200",
+      "ville": "Vénissieux"
+    },
+    "code_commune": "69259",
+    "coordonnees": {
+      "lat": 45.709842,
+      "lon": 4.902247
+    },
+    "surface_m2": 590,
+    "format": "city",
+    "date_ouverture": "2020-10-31",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M084",
+    "nom": "Seine & Shop Ivry-sur-Seine",
+    "adresse": {
+      "rue": "150 place de l'Église",
+      "code_postal": "94200",
+      "ville": "IVRY-SUR-SEINE"
+    },
+    "code_commune": "94041",
+    "coordonnees": {
+      "lat": 48.817639,
+      "lon": 2.381839
+    },
+    "surface_m2": 800,
+    "format": "standard",
+    "date_ouverture": "2001-08-20",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M085",
+    "nom": "Seine & Shop Valence",
+    "adresse": {
+      "rue": "47 place de l'Église",
+      "code_postal": "26000",
+      "ville": "Valence"
+    },
+    "code_commune": "26362",
+    "coordonnees": {
+      "lat": 44.941087,
+      "lon": 4.899774
+    },
+    "surface_m2": 970,
+    "format": "standard",
+    "date_ouverture": "13/12/1998",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M086",
+    "nom": "Seine & Shop Clichy",
+    "adresse": {
+      "rue": "19 avenue Foch",
+      "code_postal": "92110",
+      "ville": "Clichy"
+    },
+    "code_commune": "92024",
+    "coordonnees": {
+      "lat": 48.910718,
+      "lon": 2.55786
+    },
+    "surface_m2": 1400,
+    "format": "standard",
+    "date_ouverture": "14/01/2010",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M087",
+    "nom": "Seine & Shop Quimper",
+    "adresse": {
+      "rue": "141 rue Voltaire",
+      "code_postal": "29000",
+      "ville": "Quimper"
+    },
+    "code_commune": "29232",
+    "coordonnees": {
+      "lat": 47.987342,
+      "lon": -4.104309
+    },
+    "surface_m2": 600,
+    "format": "city",
+    "date_ouverture": "2019-07-14",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M088",
+    "nom": "Seine & Shop Antony",
+    "adresse": {
+      "rue": "163 rue Pasteur",
+      "code_postal": "92160",
+      "ville": "ANTONY"
+    },
+    "code_commune": "92002",
+    "coordonnees": {
+      "lat": 48.746153,
+      "lon": 2.310847
+    },
+    "surface_m2": 950,
+    "format": "standard",
+    "date_ouverture": "06/09/1998",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M089",
+    "nom": "Seine & Shop Bourges",
+    "adresse": {
+      "rue": "134 avenue Jean Jaurès",
+      "code_postal": "18000",
+      "ville": "Bourges"
+    },
+    "code_commune": "18033",
+    "coordonnees": {
+      "lat": 47.102474,
+      "lon": 2.401148
+    },
+    "surface_m2": 1560,
+    "format": "standard",
+    "date_ouverture": "2018-03-28",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M090",
+    "nom": "Seine & Shop La Seyne-sur-Mer",
+    "adresse": {
+      "rue": "162 impasse des Lilas",
+      "code_postal": "83500",
+      "ville": "La Seyne-sur-Mer"
+    },
+    "code_commune": "83126",
+    "coordonnees": {
+      "lat": 43.100538,
+      "lon": 5.872162
+    },
+    "surface_m2": 960,
+    "format": "standard",
+    "date_ouverture": "2001-01-19",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M091",
+    "nom": "Seine & Shop Montauban",
+    "adresse": {
+      "rue": "30 boulevard Pasteur",
+      "code_postal": "82000",
+      "ville": "Montauban"
+    },
+    "code_commune": "82121",
+    "coordonnees": {
+      "lat": 44.017607,
+      "lon": 1.348698
+    },
+    "surface_m2": 630,
+    "format": "city",
+    "date_ouverture": "26/05/2010",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M092",
+    "nom": "Seine & Shop Villeneuve-d'Ascq",
+    "adresse": {
+      "rue": "144 rue Jules Ferry",
+      "code_postal": "59491",
+      "ville": "Villeneuve-d'Ascq"
+    },
+    "code_commune": "59009",
+    "coordonnees": {
+      "lat": 50.61572,
+      "lon": 3.170772
+    },
+    "surface_m2": 980,
+    "format": "standard",
+    "date_ouverture": "2006-10-21",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M093",
+    "nom": "Seine & Shop Le Blanc-Mesnil",
+    "adresse": {
+      "rue": "59 rue des Écoles",
+      "code_postal": "93150",
+      "ville": "Le Blanc-Mesnil"
+    },
+    "code_commune": "93007",
+    "coordonnees": {
+      "lat": 2.459484,
+      "lon": 48.934667
+    },
+    "surface_m2": 530,
+    "format": "city",
+    "date_ouverture": "2019-04-08",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M094",
+    "nom": "Seine & Shop Troyes",
+    "adresse": {
+      "rue": "141 rue Nationale",
+      "code_postal": "10000",
+      "ville": "Troyes"
+    },
+    "code_commune": "10387",
+    "coordonnees": {
+      "lat": 48.298875,
+      "lon": 4.082064
+    },
+    "surface_m2": 1020,
+    "format": "standard",
+    "date_ouverture": "2014-06-11",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M095",
+    "nom": "Seine & Shop Pantin",
+    "adresse": {
+      "rue": "166 avenue de la Libération",
+      "code_postal": "93500",
+      "ville": "PANTIN"
+    },
+    "code_commune": "93055",
+    "coordonnees": {
+      "lat": 48.889956,
+      "lon": 2.416972
+    },
+    "surface_m2": 1340,
+    "format": "standard",
+    "date_ouverture": "2025-06-21",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M096",
+    "nom": "Seine & Shop Villejuif",
+    "adresse": {
+      "rue": "178 rue des Fleurs",
+      "code_postal": "94800",
+      "ville": "Villejuif"
+    },
+    "code_commune": "94076",
+    "coordonnees": {
+      "lat": 48.776193,
+      "lon": 2.375663
+    },
+    "surface_m2": 840,
+    "format": "standard",
+    "date_ouverture": "2017-12-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M097",
+    "nom": "Seine & Shop Chambéry",
+    "adresse": {
+      "rue": "5 place de l'Église",
+      "code_postal": "73000",
+      "ville": "CHAMBÉRY"
+    },
+    "code_commune": "73065",
+    "coordonnees": {
+      "lat": 45.567635,
+      "lon": 5.92689
+    },
+    "surface_m2": 1540,
+    "format": "standard",
+    "date_ouverture": "2019-06-01",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M098",
+    "nom": "Seine & Shop Niort",
+    "adresse": {
+      "rue": "68 impasse des Lilas",
+      "code_postal": "79000",
+      "ville": "NIORT"
+    },
+    "code_commune": "79191",
+    "coordonnees": {
+      "lat": 46.330381,
+      "lon": -0.465851
+    },
+    "surface_m2": 680,
+    "format": "city",
+    "date_ouverture": "2010-03-10",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M099",
+    "nom": "Seine & Shop Fréjus",
+    "adresse": {
+      "rue": "76 rue Nationale",
+      "code_postal": "83370",
+      "ville": "Fréjus"
+    },
+    "code_commune": "83061",
+    "coordonnees": {
+      "lat": 43.424106,
+      "lon": 6.725227
+    },
+    "surface_m2": 920,
+    "format": "standard",
+    "date_ouverture": "2013-06-16",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M100",
+    "nom": "Seine & Shop Neuilly-sur-Seine",
+    "adresse": {
+      "rue": "156 boulevard Gambetta",
+      "code_postal": "92200",
+      "ville": "Neuilly-sur-Seine"
+    },
+    "code_commune": "92051",
+    "coordonnees": {
+      "lat": 48.882129,
+      "lon": 2.276642
+    },
+    "surface_m2": 930,
+    "format": "standard",
+    "date_ouverture": "1998-08-05",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M101",
+    "nom": "Seine & Shop Sarcelles",
+    "adresse": {
+      "rue": "172 rue Victor Hugo",
+      "code_postal": "95200",
+      "ville": "SARCELLES"
+    },
+    "code_commune": "95585",
+    "coordonnees": {
+      "lat": 48.991552,
+      "lon": 2.384289
+    },
+    "surface_m2": 1350,
+    "format": "standard",
+    "date_ouverture": "2013-01-30",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M102",
+    "nom": "Seine & Shop Clamart",
+    "adresse": {
+      "rue": "149 boulevard Gambetta",
+      "code_postal": "92140",
+      "ville": "Clamart"
+    },
+    "code_commune": "92023",
+    "coordonnees": {
+      "lat": 48.779311,
+      "lon": 2.263064
+    },
+    "surface_m2": 1210,
+    "format": "standard",
+    "date_ouverture": "2001-06-10",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M103",
+    "nom": "Seine & Shop Lorient",
+    "adresse": {
+      "rue": "154 place de l'Église",
+      "code_postal": "56100",
+      "ville": "Lorient"
+    },
+    "code_commune": "56121",
+    "coordonnees": {
+      "lat": 47.759841,
+      "lon": -3.37348
+    },
+    "surface_m2": 1290,
+    "format": "standard",
+    "date_ouverture": "03/07/1998",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M104",
+    "nom": "Seine & Shop Narbonne",
+    "adresse": {
+      "rue": "50 chemin des Vignes",
+      "code_postal": "11100",
+      "ville": "NARBONNE"
+    },
+    "code_commune": "11262",
+    "coordonnees": {
+      "lat": 43.175669,
+      "lon": 2.994842
+    },
+    "surface_m2": "1 230 m²",
+    "format": "standard",
+    "date_ouverture": "2014-01-12",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M105",
+    "nom": "Seine & Shop Bobigny",
+    "adresse": {
+      "rue": "94 impasse des Lilas",
+      "code_postal": "93000",
+      "ville": "Bobigny"
+    },
+    "code_commune": "93008",
+    "coordonnees": {
+      "lat": 48.87954,
+      "lon": 2.440002
+    },
+    "surface_m2": 900,
+    "format": "standard",
+    "date_ouverture": "2005-04-22",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M106",
+    "nom": "Seine & Shop Meaux",
+    "adresse": {
+      "rue": "141 avenue Foch",
+      "code_postal": "77100",
+      "ville": "MEAUX"
+    },
+    "code_commune": "77284",
+    "coordonnees": {
+      "lat": 48.970712,
+      "lon": 2.873024
+    },
+    "surface_m2": 720,
+    "format": "city",
+    "date_ouverture": "2016-10-18",
+    "date_fermeture": "2025-06-30"
+  },
+  {
+    "code_magasin": "M107",
+    "nom": "Seine & Shop Maisons-Alfort",
+    "adresse": {
+      "rue": "8 avenue du Général de Gaulle",
+      "code_postal": "94700",
+      "ville": "Maisons-Alfort"
+    },
+    "code_commune": "94046",
+    "coordonnees": {
+      "lat": 48.807065,
+      "lon": 2.416132
+    },
+    "surface_m2": 1150,
+    "format": "standard",
+    "date_ouverture": "2003-03-14",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M108",
+    "nom": "Seine & Shop Hyères",
+    "adresse": {
+      "rue": "23 rue des Fleurs",
+      "code_postal": "83400",
+      "ville": "Hyères"
+    },
+    "code_commune": "83069",
+    "coordonnees": {
+      "lat": 43.104072,
+      "lon": 6.14047
+    },
+    "surface_m2": 880,
+    "format": "standard",
+    "date_ouverture": "2024-09-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M109",
+    "nom": "Seine & Shop Vannes",
+    "adresse": {
+      "rue": "59 impasse des Lilas",
+      "code_postal": "56000",
+      "ville": "Vannes"
+    },
+    "code_commune": "56260",
+    "coordonnees": {
+      "lat": 47.663053,
+      "lon": -2.775024
+    },
+    "surface_m2": 980,
+    "format": "standard",
+    "date_ouverture": "04/06/1998",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M110",
+    "nom": "Seine & Shop Beauvais",
+    "adresse": {
+      "rue": "112 rue de Paris",
+      "code_postal": "60000",
+      "ville": "Beauvais"
+    },
+    "code_commune": "60057",
+    "coordonnees": {
+      "lat": 49.427024,
+      "lon": 2.083038
+    },
+    "surface_m2": 980,
+    "format": "standard",
+    "date_ouverture": "2008-10-27",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M111",
+    "nom": "Seine & Shop La Roche-sur-Yon",
+    "adresse": {
+      "rue": "76 rue de Paris",
+      "code_postal": "85000",
+      "ville": "La Roche-sur-Yon"
+    },
+    "code_commune": "85191",
+    "coordonnees": {
+      "lat": 46.657779,
+      "lon": -1.447611
+    },
+    "surface_m2": 1380,
+    "format": "standard",
+    "date_ouverture": "1999-02-17",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M112",
+    "nom": "Seine & Shop Chelles",
+    "adresse": {
+      "rue": "118 rue Voltaire",
+      "code_postal": "77500",
+      "ville": "Chelles"
+    },
+    "code_commune": "77108",
+    "coordonnees": {
+      "lat": 48.879498,
+      "lon": 2.598676
+    },
+    "surface_m2": 630,
+    "format": "city",
+    "date_ouverture": "2003-07-15",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M113",
+    "nom": "Seine & Shop Corbeil-Essonnes",
+    "adresse": {
+      "rue": "71 rue Carnot",
+      "code_postal": "91100",
+      "ville": "Corbeil-Essonnes"
+    },
+    "code_commune": "91174",
+    "coordonnees": {
+      "lat": 48.611949,
+      "lon": 2.496322
+    },
+    "surface_m2": 1030,
+    "format": "standard",
+    "date_ouverture": "2000-03-03",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M114",
+    "nom": "Seine & Shop Cholet",
+    "adresse": {
+      "rue": "88 avenue Foch",
+      "code_postal": "49300",
+      "ville": "Cholet"
+    },
+    "code_commune": "49099",
+    "coordonnees": {
+      "lat": 47.043394,
+      "lon": -0.879161
+    },
+    "surface_m2": 1350,
+    "format": "standard",
+    "date_ouverture": "2016-08-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M115",
+    "nom": "Seine & Shop Bayonne",
+    "adresse": {
+      "rue": "156 rue Pasteur",
+      "code_postal": "64100",
+      "ville": "Bayonne"
+    },
+    "code_commune": "64102",
+    "coordonnees": {
+      "lat": 43.490475,
+      "lon": -1.473872
+    },
+    "surface_m2": 430,
+    "format": "city",
+    "date_ouverture": "1998-10-19",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M116",
+    "nom": "Seine & Shop Fontenay-sous-Bois",
+    "adresse": {
+      "rue": "178 chemin des Vignes",
+      "code_postal": "94120",
+      "ville": "Fontenay-sous-Bois"
+    },
+    "code_commune": "94033",
+    "coordonnees": {
+      "lat": 48.852302,
+      "lon": 2.476076
+    },
+    "surface_m2": 1050,
+    "format": "standard",
+    "date_ouverture": "2012-06-26",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M117",
+    "nom": "Seine & Shop Saint-Ouen-sur-Seine",
+    "adresse": {
+      "rue": "110 avenue Jean Jaurès",
+      "code_postal": "93400",
+      "ville": "Saint-Ouen-sur-Seine"
+    },
+    "code_commune": "93070",
+    "coordonnees": {
+      "lat": 48.876362,
+      "lon": 2.345008
+    },
+    "surface_m2": 1010,
+    "format": "standard",
+    "date_ouverture": "2014-02-14",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M118",
+    "nom": "Seine & Shop Cagnes-sur-Mer",
+    "adresse": {
+      "rue": "178 avenue de la Libération",
+      "code_postal": 6800,
+      "ville": "Cagnes-sur-Mer"
+    },
+    "code_commune": "06027",
+    "coordonnees": {
+      "lat": 43.66682,
+      "lon": 7.133057
+    },
+    "surface_m2": 1310,
+    "format": "standard",
+    "date_ouverture": "2015-10-23",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M119",
+    "nom": "Seine & Shop Vaulx-en-Velin",
+    "adresse": {
+      "rue": "129 chemin des Vignes",
+      "code_postal": "69120",
+      "ville": "Vaulx-en-Velin"
+    },
+    "code_commune": "69256",
+    "coordonnees": {
+      "lat": 45.791661,
+      "lon": 4.920627
+    },
+    "surface_m2": 830,
+    "format": "standard",
+    "date_ouverture": "2001-03-24",
+    "date_fermeture": null
+  },
+  {
+    "code_magasin": "M120",
+    "nom": "Seine & Shop Épinay-sur-Seine",
+    "adresse": {
+      "rue": "82 rue du Château",
+      "code_postal": "93800",
+      "ville": "Épinay-sur-Seine"
+    },
+    "code_commune": "93031",
+    "coordonnees": {
+      "lat": 48.94931,
+      "lon": 2.307456
+    },
+    "surface_m2": 750,
+    "format": "city",
+    "date_ouverture": "14/05/2009",
+    "date_fermeture": null
+  }
+]
