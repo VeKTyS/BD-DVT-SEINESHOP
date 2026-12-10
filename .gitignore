@@ -1,1 +1,16 @@
 docs/
+
+# Build et sorties
+target/
+output/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE / OS
+.idea/
+.vscode/
+.bsp/
+.metals/
+*.iml
+.DS_Store

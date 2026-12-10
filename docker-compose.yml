@@ -1,0 +1,47 @@
+# Socle d'exécution du projet.
+#   docker compose up -d                -> démarre MongoDB seul (en fond)
+#   docker compose run --rm maven ...   -> compile / teste avec Maven
+#   docker compose run --rm spark ...   -> lance un job avec spark-submit
+# Maven et Spark sont dans le profil "tools" : ils ne démarrent que sur demande.
+
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: seineshop-mongo
+    # Lié à 127.0.0.1 uniquement : la base n'a pas de mot de passe en local,
+    # elle ne doit pas être joignable depuis le reste du réseau.
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  maven:
+    image: maven:3.9-eclipse-temurin-17
+    profiles: ["tools"]
+    working_dir: /app
+    volumes:
+      - .:/app
+      - m2-cache:/root/.m2   # dépendances téléchargées une seule fois
+
+  spark:
+    image: apache/spark:4.0.5-scala2.13-java17-ubuntu
+    profiles: ["tools"]
+    working_dir: /app
+    user: root               # pour écrire dans le dossier monté depuis Windows
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      DATA_DIR: /app/data
+    volumes:
+      - .:/app
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo-data:
+  m2-cache:
